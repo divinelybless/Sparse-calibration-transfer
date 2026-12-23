@@ -1,0 +1,4 @@
+scenario,repetitions,certified_coverage,holdout_rejection_rate,median_max_bias_bound,median_true_worst_bias,total_shots
+shared,400,1.0,0.0,0.11057157523015608,0.01999966666833333,720000
+context_drift,400,1.0,0.0,0.12917065743661454,0.049994791829424665,720000
+unmodelled_jump,400,0.0,0.7875,0.12917065743661454,0.1996668332936563,720000

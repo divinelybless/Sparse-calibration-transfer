@@ -1,0 +1,4 @@
+mode,repetitions,uniform_coverage_rate,median_maximum_actual_bias,median_maximum_certified_bias,calibration_shots
+shared,400,1.0,0.0499676592190573,0.07977061117754898,200000
+bounded_context,400,0.995,0.051538219040332976,0.08357068719068877,200000
+unmodelled_context,400,0.0,0.2059709987731185,0.08262059576017808,200000

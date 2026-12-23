@@ -1,0 +1,37 @@
+{
+  "matrix_max_abs_error": 9.992007221626409e-16,
+  "linear_program_max_abs_error": 2.7755575615628914e-17,
+  "linear_program_solves": 480,
+  "summary": [
+    {
+      "scenario": "shared",
+      "repetitions": 400,
+      "angle_covered": 399,
+      "bias_covered": 400,
+      "median_max_bound": 0.0005011600616315656,
+      "max_actual_bias": 0.00016506162081830755,
+      "anchor_shots": 600000
+    },
+    {
+      "scenario": "smooth",
+      "repetitions": 400,
+      "angle_covered": 399,
+      "bias_covered": 399,
+      "median_max_bound": 0.0012680572916689468,
+      "max_actual_bias": 0.0010314546053979967,
+      "anchor_shots": 600000
+    },
+    {
+      "scenario": "jump",
+      "repetitions": 400,
+      "angle_covered": 0,
+      "bias_covered": 0,
+      "median_max_bound": 0.001270283737401782,
+      "max_actual_bias": 0.01633200255668199,
+      "anchor_shots": 600000
+    }
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+}
