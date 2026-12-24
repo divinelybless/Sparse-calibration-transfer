@@ -23,3 +23,10 @@ Decompress it with `gzip -dk representative_transfer/signed_trials.csv.gz`,
 or regenerate the original CSV with `python reproduce_all.py`.
 The entry for this trial log in [SHA256.json](SHA256.json) is the checksum of
 the decompressed CSV. All other checksums refer to the files as stored.
+
+## Physical Review A revision
+
+The representative_transfer/review_baselines.py script adds the matched-budget
+direct probe baselines, inferred-cap study, and contrast stress test. It generates
+review_baselines_summary.csv and review_figure.pdf next to the script. The figure
+uses the archived mismatch trials from signed_summary.csv.

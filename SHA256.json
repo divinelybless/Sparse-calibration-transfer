@@ -1,6 +1,6 @@
 {
   "sparse_anchor_results.csv": "83909067f5af9b5bdd156b3fbb8111edaf125de71c1cfbfb0fe1e6aae10e4a07",
-  "reproduce_all.py": "d7e32acbbdefe6daf88c36e649829613996b6b34d2f9a697d3384827adaa1f26",
+  "reproduce_all.py": "6107d2d82975964837b795bb32265036f8134613c0dfd665ceefdc4b1da275ea",
   "coherent_composition_summary.csv": "652fe9e01edcb73fbba0876c6d1a3b12563818e3f05e7dbb59d72391d4da6826",
   "experiment_sparse_anchor.py": "4816e09e82430b87ec03445fd59cbb95a5320d213ece017a2f419b6203bc0150",
   "coherent_composition_results.csv": "d113b410fd75bcb9f154c54e9fa312c266c11b18662f6d353b29ce1c8df2aab4",
@@ -31,5 +31,9 @@
   "representative_transfer/compare_signed_transfer.py": "18f5689ead2a393c37c3a3ed1315bb510066be0c109a5a274cf3ee71791b23e9",
   "representative_transfer/signed_summary.csv": "09e5bd7d0ddce8199bf01932683f8313e6966ee2cbcfe1af6282ee4e339f1bf9",
   "representative_transfer/signed_trials.csv": "64161bebfcf910bd245ecfd29979ca07c689d4b66acc36fba3dc8f94cc983f11",
-  "representative_transfer/signed_transfer.pdf": "96eedac58bf4860b584259ea2f01ad8683a9c5c872c57e24d37a08ee265b60c0"
+  "representative_transfer/signed_transfer.pdf": "96eedac58bf4860b584259ea2f01ad8683a9c5c872c57e24d37a08ee265b60c0",
+  "README.md": "2e02dd2409c3e4cf16dd5a7df6459f6bb6d7d0e130ab9f77f74580f37a16088e",
+  "representative_transfer/review_baselines.py": "dcb22b8e725f165410b7a60e9d3154aa2485f57100dc9cf5a0b1c73e0f1f36ff",
+  "representative_transfer/review_baselines_summary.csv": "e8e1288af419548b0386d98958590fce0c0c2b74e3a024292c434e80860a2961",
+  "representative_transfer/review_figure.pdf": "502e5cabf596a0a3705e31da05c937c46f60ff63365d0ab550ad00bb8712f863"
 }

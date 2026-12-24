@@ -3,7 +3,7 @@ from pathlib import Path
 import subprocess,sys,csv,json,hashlib,platform
 import numpy as np, scipy
 root=Path(__file__).resolve().parent
-for script in ('rerun_sparse_anchor/experiment_sparse_anchor.py','rerun_coherent_composition/experiment_coherent_composition.py','new_checks/verify_controlled_circuits.py','context_studies/experiment_context_envelopes.py','representative_transfer/compare_allocations.py','representative_transfer/compare_signed_transfer.py'):
+for script in ('rerun_sparse_anchor/experiment_sparse_anchor.py','rerun_coherent_composition/experiment_coherent_composition.py','new_checks/verify_controlled_circuits.py','context_studies/experiment_context_envelopes.py','representative_transfer/compare_allocations.py','representative_transfer/compare_signed_transfer.py','representative_transfer/review_baselines.py'):
  subprocess.run([sys.executable,str(root/script)],check=True)
 comparisons=[]
 for prefix,folder in [('sparse_anchor','rerun_sparse_anchor'),('coherent_composition','rerun_coherent_composition')]:
